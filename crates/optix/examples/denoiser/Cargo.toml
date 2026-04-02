@@ -8,4 +8,4 @@ optix = { version = "0.1", path = "../../" }
 structopt = "0.3"
 cust = { version = "0.3", path = "../../../cust", features = ["impl_glam", "bytemuck"] }
 image = "0.25.5"
-glam = { version = "0.30", features = ["bytemuck"] }
+glam = { version = "0.32", features = ["bytemuck"] }

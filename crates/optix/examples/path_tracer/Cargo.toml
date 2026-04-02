@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-glam = { version = "0.30", features = ["bytemuck", "cuda", "mint"] }
+glam = { version = "0.32", features = ["bytemuck", "cuda", "mint"] }
 bytemuck = { version = "1.21", features = ["derive"] }
 cust = { version = "0.3", path = "../../../cust", features = ["impl_glam"] }
 image = "0.25.5"
